@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:44:22Z",
+  "generated_at": "2027-01-02T08:45:50Z",
   "total_domains": 1,
   "total_certs": 88,
   "domains": [
@@ -7,8 +7,8 @@
       "domain": "nmap.org",
       "display_name": "fmfalgun",
       "display_loc": "Chennai, India",
-      "queried_at": "2027-01-01T09:15:15Z",
-      "last_refreshed": "2027-01-01T10:44:22Z",
+      "queried_at": "2027-01-02T08:45:50Z",
+      "last_refreshed": "2027-01-02T08:45:50Z",
       "cert_count": 88,
       "direct_subdomains": 337,
       "wildcards": 0,
